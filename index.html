@@ -664,7 +664,7 @@
     .app-toast.warning { background: #d97706; color: #fff; }
     @media (max-width: 820px) { .app-toast { bottom: 84px; right: 14px; left: 14px; max-width: none; text-align: center; } }
 
-    /* === v4.1.0: S3 TECH BLUEPRINT SPLASH / SYNC SCREEN === */
+    /* === v4.2.1: S3 TECH BLUEPRINT SPLASH / SYNC SCREEN === */
     .sync-lock-overlay {
       position: fixed; inset: 0; z-index: 360;
       background:
@@ -916,7 +916,7 @@
         font-size: 0.78rem !important;
         border-radius: 999px !important;
       }
-      /* === v4.1.0: H1 COMPACT 1-ROW 48px HEADER (ALL TABS) === */
+      /* === v4.2.1: H1 COMPACT 1-ROW 48px HEADER (ALL TABS) === */
       .topbar {
         padding: calc(6px + env(safe-area-inset-top, 0px)) 10px 6px !important;
         min-height: calc(48px + env(safe-area-inset-top, 0px)) !important;
@@ -1037,7 +1037,7 @@
       #poImportScmFields > div:last-child {
         grid-template-columns: 1fr 1fr !important;
       }
-      /* .topbar-actions styled above in v4.1.0 H1 */
+      /* .topbar-actions styled above in v4.2.1 H1 */
       .app-toast {
         bottom: calc(124px + env(safe-area-inset-bottom)) !important;
       }
@@ -1058,7 +1058,7 @@
         font-size: 0.78rem !important;
       }
     }
-    /* === v4.1.0: PWA STANDALONE FULL-SCREEN POLISH === */
+    /* === v4.2.1: PWA STANDALONE FULL-SCREEN POLISH === */
     @media all and (display-mode: standalone) {
       .topbar {
         background: var(--surface);
@@ -1085,7 +1085,7 @@
         <div style="display:flex;align-items:center;gap:6px;flex-wrap:nowrap;">
           <span class="brand-title-full">Quản Lý Tồn Kho Phụ Tùng</span>
           <span class="brand-title-short">Quản lý spare part</span>
-          <span id="appVersionBadge" style="font-size:0.68rem;font-weight:700;padding:1px 7px;border-radius:999px;background:rgba(37,99,235,0.12);color:var(--primary);border:1px solid rgba(37,99,235,0.28);letter-spacing:0.02em;">v4.1.0</span>
+          <span id="appVersionBadge" style="font-size:0.68rem;font-weight:700;padding:1px 7px;border-radius:999px;background:rgba(37,99,235,0.12);color:var(--primary);border:1px solid rgba(37,99,235,0.28);letter-spacing:0.02em;">v4.2.1</span>
         </div>
         <div id="fileStatus" style="font-size:0.75rem;color:var(--text-muted);font-weight:400;">Chưa nạp dữ liệu Excel</div>
       </div>
@@ -1116,7 +1116,7 @@
       <button class="nav-item" data-view="guide">📘 Hướng dẫn</button>
       <button class="nav-item" data-view="settings">⚙️ Cài đặt</button>
       <div id="sidebarVersionFoot" style="margin-top:auto;padding:10px 12px 4px;font-size:0.72rem;color:var(--text-muted);border-top:1px solid var(--border);line-height:1.35;">
-        Phiên bản <b id="sidebarVerText">v4.1.0</b><br><span id="sidebarBuildDate">Cập nhật: 22/12/2026</span>
+        Phiên bản <b id="sidebarVerText">v4.2.1</b><br><span id="sidebarBuildDate">Cập nhật: 23/12/2026</span>
       </div>
     </nav>
 
@@ -1649,7 +1649,7 @@
                     <th class="sticky-col-left sortable-col" data-sort-tab="po" data-sort-col="quy_cach">Vật tư <span class="sort-ind" id="sind-po-quy_cach">⇅</span></th>
                     <th>Chứng từ (OA / SCM)</th>
                     <th class="sortable-col" data-sort-tab="po" data-sort-col="con_thieu">SL (Đặt / Nhận / Thiếu) <span class="sort-ind" id="sind-po-con_thieu">⇅</span></th>
-                    <th class="sortable-col" data-sort-tab="po" data-sort-col="ngay_hang_ve">Ngày về / Trạng thái <span class="sort-ind" id="sind-po-ngay_hang_ve">▼</span></th>
+                    <th class="sortable-col" data-sort-tab="po" data-sort-col="ngay_hang_ve">Ngày mua / Về / Trạng thái <span class="sort-ind" id="sind-po-ngay_hang_ve">▼</span></th>
                     <th>NCC / Liên kết</th>
                     <th>Thao tác</th>
                   </tr>
@@ -1657,7 +1657,7 @@
                 <tbody id="poTbody"></tbody>
               </table>
             </div>
-            <div class="mobile-sort-wrap"><select class="mobile-sort-select" data-sort-tab="po"><option value="ngay_hang_ve|desc">Sắp xếp: Ngày hàng về mới nhất</option><option value="ngay_hang_ve|asc">Sắp xếp: Ngày hàng về cũ nhất</option><option value="con_thieu|desc">Sắp xếp: Còn thiếu nhiều nhất</option><option value="quy_cach|asc">Sắp xếp: Quy cách A-Z</option></select></div>
+            <div class="mobile-sort-wrap"><select class="mobile-sort-select" data-sort-tab="po"><option value="ngay_hang_ve|desc">Sắp xếp: Ngày hàng về mới nhất</option><option value="ngay_hang_ve|asc">Sắp xếp: Ngày hàng về cũ nhất</option><option value="ngay_mo_don|desc">Sắp xếp: Ngày mua mới nhất</option><option value="ngay_mo_don|asc">Sắp xếp: Ngày mua cũ nhất</option><option value="con_thieu|desc">Sắp xếp: Còn thiếu nhiều nhất</option><option value="quy_cach|asc">Sắp xếp: Quy cách A-Z</option></select></div>
             <div id="poMobileCards" class="inv-mobile-cards"></div>
             <div class="pagination" id="poPagination"></div>
           </div>
@@ -1961,7 +1961,7 @@
         <div class="guide-v2-hero">
           <div>
             <h2>📘 Hướng dẫn sử dụng Hệ thống Quản Lý Kho Phụ Tùng</h2>
-            <p>Phiên bản đồng bộ: <b>v4.1.0</b> • Cập nhật: <b>22/12/2026</b> • Có hình mẫu giao diện, đánh số ghi chú &amp; xuất file trực tiếp.</p>
+            <p>Phiên bản đồng bộ: <b>v4.2.1</b> • Cập nhật: <b>23/12/2026</b> • Có hình mẫu giao diện, đánh số ghi chú &amp; xuất file trực tiếp.</p>
           </div>
           <div class="guide-v2-actions no-print">
             <button type="button" class="btn btn-sm" id="btnPrintGuidePdf" style="background:#ffffff;color:#0f172a;font-weight:700;">🖨️ Xuất / In PDF</button>
@@ -1975,7 +1975,7 @@
             <h3><span>1. Khởi động, Đồng bộ Cloud &amp; Bảo vệ dữ liệu</span><span class="guide-pill pri">Nền tảng</span></h3>
             <div class="guide-mock">
               <div class="guide-mock-bar">
-                <span class="guide-pill pri"><span class="guide-pin">1</span> v4.1.0</span>
+                <span class="guide-pill pri"><span class="guide-pin">1</span> v4.2.1</span>
                 <span class="guide-pill ok"><span class="guide-pin">2</span> ☁️ Đồng bộ</span>
                 <span class="guide-pill warn"><span class="guide-pin">3</span> Chưa xuất Excel</span>
               </div>
@@ -2526,7 +2526,7 @@
       <button type="button" id="btnSplashSkipOffline" class="splash-skip-btn">⚡ Vào dùng ngay (Offline)</button>
     </div>
     <div class="splash-footer">
-      Phát triển bởi: <b>Quang Chinh &amp; Gemini</b> &nbsp;|&nbsp; <span id="splashVerText">v4.1.0</span> • 2026
+      Phát triển bởi: <b>Quang Chinh &amp; Gemini</b> &nbsp;|&nbsp; <span id="splashVerText">v4.2.1</span> • 2026
     </div>
   </div>
   <div id="appToast" class="app-toast"></div>
@@ -3362,12 +3362,16 @@
       initStaticDropdowns();
       if (activeNav === "dashboard") renderDashboard();
       else if (activeNav === "inventory") renderInventory();
+      else if (activeNav === "lookup") renderLookup();
       else if (activeNav === "catalog") renderCatalog();
       else if (activeNav === "history") renderHistory();
       else if (activeNav === "purchasing") renderPurchasing();
       else if (activeNav === "forecast") renderForecast();
       else if (activeNav === "audit") renderAudit();
       else if (activeNav === "reports") renderReportsView();
+      if (document.getElementById("detailModal")?.classList.contains("open") && currentModalSpec) {
+        try { openSpecModal(currentModalSpec); } catch (_) {}
+      }
     }
     let inFlightSyncCount = 0;
     window.addEventListener("beforeunload", (e) => {
@@ -3390,11 +3394,11 @@
       updateExportBadge();
       document.getElementById("fileStatus").textContent = `${appData.fileName} • Cập nhật: ${appData.updatedAt}`;
       rebuildPartMaps();
+      renderActiveView();
       await saveToDB();
       if (!isRestoringUndo) {
         try { refreshUndoSnapshot(); await saveUndoHistoryToDB(); updateUndoUI(); } catch (_) {}
       }
-      renderActiveView();
       if (deltaOps && deltaOps.length) {
         pushDeltaToCloud(deltaOps, changedSheets);
       } else {
@@ -6139,19 +6143,21 @@
           const ord = getPoOrderedQty(p), rec = num(p["sl_da_nhan"]), rem = Math.max(0, ord - rec);
           const stLow = String(p["trang_thai"] || "").toLowerCase();
           const bCls = stLow === "open" ? "badge-warning" : (stLow === "bị giảm số lượng" ? "badge-purple" : (stLow.startsWith("cancel") ? "badge-danger" : "badge-success"));
-          const dt = excelSerialToYMD(p["ngay_hang_ve"]) || excelSerialToYMD(p["ngay_du_kien_ve"]) || "-";
+          const openDt = excelSerialToYMD(p["ngay_mo_don"]) || "";
+          const dt = excelSerialToYMD(p["ngay_hang_ve"]) || excelSerialToYMD(p["ngay_du_kien_ve"]) || "";
+          const dtLbl = openDt ? `Mua: ${openDt}${dt ? ` • Về: ${dt}` : ""}` : (dt ? `Về: ${dt}` : "-");
           return `<tr>
             <td><div class="cell-stack"><span class="cs-main">${p["so_oa"] ? `<span class="cross-link entity-link" data-etype="oa" data-eval="${esc(p["so_oa"])}">${esc(p["so_oa"])}</span>` : "-"}</span><span class="cs-sub">${p["so_scm"] ? `<span class="cross-link entity-link" data-etype="scm" data-eval="${esc(p["so_scm"])}">${esc(p["so_scm"])}</span>` : "-"}</span></div></td>
             <td><div class="cell-stack"><span class="cs-main">${ord} / ${rec}</span><span class="cs-sub" style="color:${rem > 0 ? "var(--danger)" : "var(--success)"};font-weight:600;">Thiếu: ${rem}</span></div></td>
             <td><span class="badge ${bCls}" style="font-size:0.66rem;padding:2px 6px;">${esc(p["trang_thai"] || "-")}</span></td>
-            <td><div class="cell-stack"><span class="cs-main" style="max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${p["nha_cung_cap"] ? `<span class="cross-link entity-link" data-etype="supplier" data-eval="${esc(p["nha_cung_cap"])}">${esc(p["nha_cung_cap"])}</span>` : "-"}</span><span class="cs-sub">${esc(dt)}</span></div></td>
+            <td><div class="cell-stack"><span class="cs-main" style="max-width:110px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${p["nha_cung_cap"] ? `<span class="cross-link entity-link" data-etype="supplier" data-eval="${esc(p["nha_cung_cap"])}">${esc(p["nha_cung_cap"])}</span>` : "-"}</span><span class="cs-sub">${esc(dtLbl)}</span></div></td>
           </tr>`;
         }).join("") || "<tr><td colspan='4' style='text-align:center;color:var(--text-muted);padding:12px;'>Chưa có đơn mua hàng liên quan</td></tr>"}</tbody></table></div>`;
       }
-      return `${headerHtml}<div class="table-wrap" style="max-height:240px;"><table><thead><tr><th>Số OA</th><th>Số SCM</th><th>SL duyệt OA</th><th>SL đã nhận</th><th>Thiếu</th><th>Ngày hàng về</th><th>Trạng thái</th><th>Nhà cung cấp</th></tr></thead><tbody>${pos.map(p => {
+      return `${headerHtml}<div class="table-wrap" style="max-height:240px;"><table><thead><tr><th>Số OA</th><th>Số SCM</th><th>SL duyệt OA</th><th>SL đã nhận</th><th>Thiếu</th><th>Ngày mua</th><th>Ngày hàng về</th><th>Trạng thái</th><th>Nhà cung cấp</th></tr></thead><tbody>${pos.map(p => {
         const ord = getPoOrderedQty(p), rec = num(p["sl_da_nhan"]), rem = Math.max(0, ord - rec);
-        return `<tr><td><span class="cross-link entity-link" data-etype="oa" data-eval="${esc(p["so_oa"])}">${esc(p["so_oa"] || "-")}</span></td><td><span class="cross-link entity-link" data-etype="scm" data-eval="${esc(p["so_scm"])}">${esc(p["so_scm"] || "-")}</span></td><td>${ord}</td><td>${rec}</td><td style="color:${rem > 0 ? "var(--danger)" : "var(--success)"};font-weight:600;">${rem}</td><td>${excelSerialToYMD(p["ngay_hang_ve"])}</td><td>${esc(p["trang_thai"] || "-")}</td><td><span class="cross-link entity-link" data-etype="supplier" data-eval="${esc(p["nha_cung_cap"])}">${esc(p["nha_cung_cap"] || "-")}</span></td></tr>`;
-      }).join("") || "<tr><td colspan='8' style='text-align:center;color:var(--text-muted);padding:12px;'>Chưa có đơn mua hàng liên quan</td></tr>"}</tbody></table></div>`;
+        return `<tr><td><span class="cross-link entity-link" data-etype="oa" data-eval="${esc(p["so_oa"])}">${esc(p["so_oa"] || "-")}</span></td><td><span class="cross-link entity-link" data-etype="scm" data-eval="${esc(p["so_scm"])}">${esc(p["so_scm"] || "-")}</span></td><td>${ord}</td><td>${rec}</td><td style="color:${rem > 0 ? "var(--danger)" : "var(--success)"};font-weight:600;">${rem}</td><td>${excelSerialToYMD(p["ngay_mo_don"]) || "-"}</td><td>${excelSerialToYMD(p["ngay_hang_ve"]) || "-"}</td><td>${esc(p["trang_thai"] || "-")}</td><td><span class="cross-link entity-link" data-etype="supplier" data-eval="${esc(p["nha_cung_cap"])}">${esc(p["nha_cung_cap"] || "-")}</span></td></tr>`;
+      }).join("") || "<tr><td colspan='9' style='text-align:center;color:var(--text-muted);padding:12px;'>Chưa có đơn mua hàng liên quan</td></tr>"}</tbody></table></div>`;
     }
 
     window.openSpecModal = function(spec) {
@@ -6575,7 +6581,8 @@
         sl_duyet_oa: x => getPoOrderedQty(x.r),
         sl_da_nhan: x => num(x.r["sl_da_nhan"]),
         con_thieu: x => Math.max(0, getPoOrderedQty(x.r) - num(x.r["sl_da_nhan"])),
-        ngay_hang_ve: x => getPoSortDate(x.r)
+        ngay_hang_ve: x => getPoSortDate(x.r),
+        ngay_mo_don: x => excelSerialToYMD(x.r["ngay_mo_don"] || "")
       });
       updateSortIndicators("po");
 
@@ -6596,6 +6603,7 @@
         const oaHref = safeHttpHref(r["link_oa"]), scmHref = safeHttpHref(r["link_scm"]);
         const linksHtml = `${oaHref ? `<a href="${esc(oaHref)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm">OA</a>` : ""}${scmHref ? `<a href="${esc(scmHref)}" target="_blank" rel="noopener noreferrer" class="btn btn-sm">SCM</a>` : ""}` || "-";
 
+        const openDateStr = excelSerialToYMD(r["ngay_mo_don"]);
         const plannedEtaStr = excelSerialToYMD(r["ngay_du_kien_ve"]);
         const recDateStr = excelSerialToYMD(r["ngay_hang_ve"]);
         const isLate = isPoOverdue(r);
@@ -6603,7 +6611,7 @@
           <td class="sticky-col-left">${renderPartCell(r["quy_cach"], r["ma_vat_tu"], r["ten_vat_tu"])}</td>
           <td><div class="cell-stack"><span class="cs-main">OA: ${r["so_oa"] ? `<span class="cross-link entity-link" data-etype="oa" data-eval="${esc(r["so_oa"])}">${esc(r["so_oa"])}</span>` : "-"}</span><span class="cs-sub">SCM: ${r["so_scm"] ? `<span class="cross-link entity-link" data-etype="scm" data-eval="${esc(r["so_scm"])}">${esc(r["so_scm"])}</span>` : "-"}</span></div></td>
           <td><div class="cell-stack"><span class="cs-main">Đặt: ${ord} | Nhận: ${rec}</span><span class="cs-sub" style="color:${rem > 0 ? "var(--danger)" : "var(--success)"};font-weight:600;">Thiếu: ${rem}</span></div></td>
-          <td><div class="cell-stack"><span><span class="badge ${bClass}">${esc(r["trang_thai"])}</span>${isLate ? ` <span class="badge badge-danger" style="font-size:0.65rem;">Trễ ETA</span>` : ""}</span>${plannedEtaStr ? `<span class="cs-sub" style="${isLate ? "color:var(--danger);font-weight:600;" : ""}">ETA: ${esc(plannedEtaStr)}</span>` : ""}${recDateStr ? `<span class="cs-sub">Về: ${esc(recDateStr)}</span>` : ""}</div></td>
+          <td><div class="cell-stack"><span><span class="badge ${bClass}">${esc(r["trang_thai"])}</span>${isLate ? ` <span class="badge badge-danger" style="font-size:0.65rem;">Trễ ETA</span>` : ""}</span>${openDateStr ? `<span class="cs-sub" style="color:var(--text);font-weight:600;">Mua: ${esc(openDateStr)}</span>` : `<span class="cs-sub">Mua: -</span>`}${plannedEtaStr ? `<span class="cs-sub" style="${isLate ? "color:var(--danger);font-weight:600;" : ""}">ETA: ${esc(plannedEtaStr)}</span>` : ""}${recDateStr ? `<span class="cs-sub">Về: ${esc(recDateStr)}</span>` : ""}</div></td>
           <td><div class="cell-stack"><span class="cs-main">${r["nha_cung_cap"] ? `<span class="cross-link entity-link" data-etype="supplier" data-eval="${esc(r["nha_cung_cap"])}">${esc(r["nha_cung_cap"])}</span>` : "-"}</span>${linksHtml !== "-" ? `<div style="display:flex;gap:4px;margin-top:2px;">${linksHtml}</div>` : ""}</div></td>
           <td style="display:flex;gap:4px;">
             ${canReceive ? `<button type="button" class="btn btn-sm btn-primary btn-po-receive" data-pokey="${esc(poKey)}">📥 Nhận hàng</button>` : ""}
@@ -6617,7 +6625,11 @@
       document.getElementById("poMobileCards").innerHTML = pageRows.map(x => {
         const r = x.r, poKey = getPoKey(r, x.idx), stLower = String(r["trang_thai"] || "").toLowerCase(), isCancel = stLower === "cancel" || stLower === "cancelled";
         const canApprove = stLower === "open" || stLower === "bị giảm số lượng", canReceive = isPoActiveOpen(r), ord = getPoOrderedQty(r), rec = num(r["sl_da_nhan"]), rem = Math.max(0, ord - rec);
-        return `<div class="inv-mcard ${isCancel ? "row-cancel" : ""}" data-spec="${esc(r["quy_cach"])}">${renderPartCell(r["quy_cach"], r["ma_vat_tu"], r["ten_vat_tu"])}<div style="font-size:0.8rem;color:var(--text-muted);margin:8px 0;">OA: <b>${esc(r["so_oa"] || "-")}</b> • SCM: <b>${esc(r["so_scm"] || "-")}</b><br/>Đặt: <b>${ord}</b> • Nhận: <b>${rec}</b> • Thiếu: <b style="color:var(--danger)">${rem}</b> • ${esc(r["trang_thai"])}</div><div style="display:flex;gap:6px;flex-wrap:wrap;">${canReceive ? `<button type="button" class="btn btn-sm btn-primary btn-po-receive" data-pokey="${esc(poKey)}">📥 Nhận hàng</button>` : ""}${canReceive && r["so_oa"] && r["so_oa"] !== "N/A" ? `<button type="button" class="btn btn-sm btn-success-outline btn-po-batch" data-oa="${esc(r["so_oa"])}">📥 Lô OA</button>` : ""}${canApprove ? `<button type="button" class="btn btn-sm btn-po-approve" data-pokey="${esc(poKey)}">✍️ Duyệt SL</button>` : ""}<button type="button" class="btn btn-sm btn-po-edit" data-poid="${esc(r["id"] || "")}" data-pokey="${esc(poKey)}">✏️ Sửa</button><button type="button" class="btn btn-sm btn-danger-outline btn-del-record" data-sheet="ql_mua_hang" data-id="${esc(r["id"] || "")}" data-idx="${x.idx}">🗑️ Xóa</button></div></div>`;
+        const openDateStr = excelSerialToYMD(r["ngay_mo_don"]), plannedEtaStr = excelSerialToYMD(r["ngay_du_kien_ve"]), recDateStr = excelSerialToYMD(r["ngay_hang_ve"]), isLate = isPoOverdue(r);
+        const mDateParts = [`Mua: <b>${esc(openDateStr || "-")}</b>`];
+        if (plannedEtaStr) mDateParts.push(`<span style="${isLate ? "color:var(--danger);font-weight:600;" : ""}">ETA: <b>${esc(plannedEtaStr)}</b></span>`);
+        if (recDateStr) mDateParts.push(`Về: <b>${esc(recDateStr)}</b>`);
+        return `<div class="inv-mcard ${isCancel ? "row-cancel" : ""}" data-spec="${esc(r["quy_cach"])}">${renderPartCell(r["quy_cach"], r["ma_vat_tu"], r["ten_vat_tu"])}<div style="font-size:0.8rem;color:var(--text-muted);margin:8px 0;line-height:1.45;">OA: <b>${esc(r["so_oa"] || "-")}</b> • SCM: <b>${esc(r["so_scm"] || "-")}</b><br/>Đặt: <b>${ord}</b> • Nhận: <b>${rec}</b> • Thiếu: <b style="color:var(--danger)">${rem}</b> • ${esc(r["trang_thai"])}${isLate ? ` <span class="badge badge-danger" style="font-size:0.62rem;">Trễ ETA</span>` : ""}<br/>${mDateParts.join(" • ")}</div><div style="display:flex;gap:6px;flex-wrap:wrap;">${canReceive ? `<button type="button" class="btn btn-sm btn-primary btn-po-receive" data-pokey="${esc(poKey)}">📥 Nhận hàng</button>` : ""}${canReceive && r["so_oa"] && r["so_oa"] !== "N/A" ? `<button type="button" class="btn btn-sm btn-success-outline btn-po-batch" data-oa="${esc(r["so_oa"])}">📥 Lô OA</button>` : ""}${canApprove ? `<button type="button" class="btn btn-sm btn-po-approve" data-pokey="${esc(poKey)}">✍️ Duyệt SL</button>` : ""}<button type="button" class="btn btn-sm btn-po-edit" data-poid="${esc(r["id"] || "")}" data-pokey="${esc(poKey)}">✏️ Sửa</button><button type="button" class="btn btn-sm btn-danger-outline btn-del-record" data-sheet="ql_mua_hang" data-id="${esc(r["id"] || "")}" data-idx="${x.idx}">🗑️ Xóa</button></div></div>`;
       }).join("");
       renderPagination("poPagination", filtered.length, poPage, p => { poPage = p; renderPurchasing(); });
     }
@@ -7906,8 +7918,8 @@
     });
 
     // === APP VERSION ===
-    const APP_VERSION = "v4.1.0";
-    const APP_BUILD_DATE = "22/12/2026";
+    const APP_VERSION = "v4.2.1";
+    const APP_BUILD_DATE = "23/12/2026";
     function renderAppVersion() {
       const topB = document.getElementById("appVersionBadge");
       if (topB) topB.textContent = APP_VERSION;
